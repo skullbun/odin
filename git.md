@@ -81,6 +81,10 @@ If successful, you'll see a message like:
 Hi <username>! You've successfully authenticated, but GitHub does not provide shell access.
 ```
 ### Use SSH instead of HTTPS
+To set new remote repository:
+```
+git remote add origin git@github.com:USERNAME/REPOSITORY.git
+```
 For new clones:
 ```
 git clone git@github.com:USERNAME/REPOSITORY.git
@@ -92,4 +96,8 @@ git remote set-url origin git@github.com:USERNAME/REPOSITORY.git
 You can check the current remote with:
 ```
 git remote -v
+```
+Push to remote repository:
+```
+git push -u origin main
 ```
